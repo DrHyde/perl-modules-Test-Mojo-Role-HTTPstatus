@@ -5,8 +5,10 @@ use warnings;
 use ExtUtils::MakeMaker;
 WriteMakefile(
     NAME         => 'Test::Mojo::Role::HTTPstatus',
-    META_MERGE => {
+    META_ADD => {
         license => 'open_source',
+},
+META_MERGE => {
         resources => {
 	        repository => 'https://github.com/DrHyde/perl-modules-Test-Mojo-Role-HTTPstatus',
 	        bugtracker => 'https://github.com/DrHyde/perl-modules-Test-Mojo-Role-HTTPstatus/issues'
